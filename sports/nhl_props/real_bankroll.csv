@@ -12,3 +12,4 @@ date,balance,source,note
 2026-11-18,156.18,user,"After Nov 17 bets (4-2, -11.61); log predicted 155.39 (+0.79 rounding). Earlier Nov 13-16 gap of -40.79 still unexplained."
 2026-11-19,170.38,user,"After Nov 18 bets (Necas + Lehkonen, $10 each, both won, +14.20). Matches log exactly. Nov 13-16 gap of -40.79 still open."
 2026-11-20,165.66,user,"After Nov 19 bets (2-2, -4.72). Matches log exactly."
+2026-12-01,130.00,user,"Log predicts 195.66 (165.66 + 30 NFL CAR punt win, logged in ai-personal-hedge-fund props/receptions/real_bets.csv). Gap -65.66: user had 1 live + 1 open bet not in the log; unconfirmed."
