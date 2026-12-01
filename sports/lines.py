@@ -191,8 +191,61 @@ def report() -> None:
         print("\nBy line\n", table(g, ["market", "line", "side"]).to_string())
 
 
+def _graded(sport: str) -> pd.DataFrame:
+    log = pd.read_csv(LOGS[sport], dtype={"result": "object"})
+    g = log[log["result"].isin(["win", "loss"])].copy()
+    g["won"] = g["result"] == "win"
+    away, home = g["game"].str.split("@").str[0], g["game"].str.split("@").str[1]
+    g["opp"] = home.where(g["team"] == away, away)
+    return g
+
+
+def winners_losers(n: int = 6) -> None:
+    """Which kinds of bets won and which lost: every slice with enough sides, ranked by flat $10 return."""
+    pd.set_option("display.width", 200)
+    for sport in LOGS:
+        if not LOGS[sport].exists():
+            continue
+        g = _graded(sport)
+        slices = {"market/side/line": (["market", "side", "line"], 60), "position/side": (["pos", "side"], 60),
+                  "player's team/side": (["team", "side"], 40), "opponent/side": (["opp", "side"], 40),
+                  "player/side": (["player", "side"], 8)}
+        print(f"\n===== {sport.upper()}: what won and what lost ({len(g)} graded sides) =====")
+        for name, (by, min_n) in slices.items():
+            t = table(g, by)
+            t = t[t["sides"] >= min_n].sort_values("roi%", ascending=False)
+            if t.empty:
+                continue
+            print(f"\n-- {name} (at least {min_n} sides) --\nWON MOST\n{t.head(n).to_string()}\nLOST MOST\n{t.tail(n).iloc[::-1].to_string()}")
+
+
+def day(date: str) -> None:
+    """One slate: every system pick with its result, plus the day's biggest surprises among all lines."""
+    pd.set_option("display.width", 200)
+    for sport in LOGS:
+        if not LOGS[sport].exists():
+            continue
+        g = _graded(sport)
+        d = g[g["date"] == date]
+        if d.empty:
+            continue
+        cols = ["game", "player", "market", "side", "line", "odds", "model_p", "actual", "result", "flat_profit"]
+        print(f"\n===== {sport.upper()} {date}: {len(d)} graded sides, all lines {d['flat_profit'].sum():+.2f} at $10 each =====")
+        p = d[d["picked"]]
+        if len(p):
+            print(f"System picks: {int(p['won'].sum())}-{int((~p['won']).sum())}, {p['flat_profit'].sum():+.2f}\n",
+                  p[cols].round(3).to_string(index=False))
+        print("\nBest-paying winners of the day\n", d[d["won"]].nlargest(5, "odds")[cols].round(3).to_string(index=False))
+        print("\nModel's worst misses (highest model chance that lost)\n",
+              d[~d["won"]].nlargest(5, "model_p")[cols].round(3).to_string(index=False))
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1]
+    if cmd == "winners":
+        winners_losers()
+    elif cmd == "day":
+        day(sys.argv[2])
     if cmd == "record":
         print(len(record(sys.argv[2], sys.argv[3])), "sides recorded")
     elif cmd == "backfill":
