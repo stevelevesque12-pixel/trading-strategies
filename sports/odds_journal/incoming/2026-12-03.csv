@@ -1,0 +1,44 @@
+sport,league,date,game,start_time_ET,team,player,market,line,selection,odds
+Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Match Result,,Tottenham Hotspur,1.77
+Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Match Result,,Draw,3.8
+Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Match Result,,Fulham FC,4.4
+Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Total Goals,0.5,Over,1.045
+Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Total Goals,0.5,Under,10.0
+Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Total Goals,1.5,Over,1.27
+Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Total Goals,1.5,Under,3.5
+Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Total Goals,2.5,Over,1.87
+Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Total Goals,2.5,Under,1.83
+Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Total Goals,3.5,Over,3.2
+Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Total Goals,3.5,Under,1.31
+Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Total Goals,4.5,Over,6.25
+Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Total Goals,4.5,Under,1.11
+Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Total Goals,5.5,Over,12.5
+Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Total Goals,5.5,Under,1.03
+Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Total Goals,6.5,Over,26.0
+Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Total Goals,6.5,Under,1.001
+Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Both Teams To Score,,Yes,1.8
+Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Both Teams To Score,,No,1.87
+Tennis,WTA 125K Angers (FRA) - Hard,2026-12-03,Katarina Zavatska vs Clara Burel,13:15,,,Match Winner,,K. Zavatska,4.0
+Tennis,WTA 125K Angers (FRA) - Hard,2026-12-03,Katarina Zavatska vs Clara Burel,13:15,,,Match Winner,,C. Burel,1.22
+Tennis,WTA 125K Angers (FRA) - Hard,2026-12-03,Katarina Zavatska vs Clara Burel,13:15,,,Total Games,20.5,Over,1.91
+Tennis,WTA 125K Angers (FRA) - Hard,2026-12-03,Katarina Zavatska vs Clara Burel,13:15,,,Total Games,20.5,Under,1.75
+Tennis,WTA 125K Angers (FRA) - Hard,2026-12-03,Elsa Jacquemot vs Aliona Falei,15:15,,,Match Winner,,E. Jacquemot,1.62
+Tennis,WTA 125K Angers (FRA) - Hard,2026-12-03,Elsa Jacquemot vs Aliona Falei,15:15,,,Match Winner,,A. Falei,2.2
+Tennis,WTA 125K Angers (FRA) - Hard,2026-12-03,Elsa Jacquemot vs Aliona Falei,15:15,,,Total Games,21.5,Over,1.8
+Tennis,WTA 125K Angers (FRA) - Hard,2026-12-03,Elsa Jacquemot vs Aliona Falei,15:15,,,Total Games,21.5,Under,1.87
+Tennis,WTA 125K Quito (ECU) - Clay,2026-12-03,Marie Vogt vs Miriana Tona,10:00,,,Match Winner,,M. Vogt,1.67
+Tennis,WTA 125K Quito (ECU) - Clay,2026-12-03,Marie Vogt vs Miriana Tona,10:00,,,Match Winner,,M. Tona,2.1
+Tennis,WTA 125K Quito (ECU) - Clay,2026-12-03,Marie Vogt vs Miriana Tona,10:00,,,Total Games,20.5,Over,1.7
+Tennis,WTA 125K Quito (ECU) - Clay,2026-12-03,Marie Vogt vs Miriana Tona,10:00,,,Total Games,20.5,Under,2.0
+Tennis,WTA 125K Quito (ECU) - Clay,2026-12-03,Marie Vogt vs Miriana Tona,10:00,,,Total Games,21.5,Over,1.85
+Tennis,WTA 125K Quito (ECU) - Clay,2026-12-03,Marie Vogt vs Miriana Tona,10:00,,,Total Games,21.5,Under,1.83
+Tennis,WTA 125K Quito (ECU) - Clay,2026-12-03,Marie Vogt vs Miriana Tona,10:00,,,Total Games,22.5,Over,2.1
+Tennis,WTA 125K Quito (ECU) - Clay,2026-12-03,Marie Vogt vs Miriana Tona,10:00,,,Total Games,22.5,Under,1.62
+NFL,NFL,2026-12-03,Kansas City Chiefs @ Los Angeles Rams,20:15,Kansas City Chiefs,,1st Drive Outcome,,Offensive TD,3.5
+NFL,NFL,2026-12-03,Kansas City Chiefs @ Los Angeles Rams,20:15,Kansas City Chiefs,,1st Drive Outcome,,Field goal made,5.0
+NFL,NFL,2026-12-03,Kansas City Chiefs @ Los Angeles Rams,20:15,Kansas City Chiefs,,1st Drive Outcome,,Punt,2.049
+NFL,NFL,2026-12-03,Kansas City Chiefs @ Los Angeles Rams,20:15,Kansas City Chiefs,,1st Drive Outcome,,Any other outcome,6.0
+NFL,NFL,2026-12-03,Kansas City Chiefs @ Los Angeles Rams,20:15,Los Angeles Rams,,1st Drive Outcome,,Offensive TD,3.799
+NFL,NFL,2026-12-03,Kansas City Chiefs @ Los Angeles Rams,20:15,Los Angeles Rams,,1st Drive Outcome,,Field goal made,5.0
+NFL,NFL,2026-12-03,Kansas City Chiefs @ Los Angeles Rams,20:15,Los Angeles Rams,,1st Drive Outcome,,Punt,1.95
+NFL,NFL,2026-12-03,Kansas City Chiefs @ Los Angeles Rams,20:15,Los Angeles Rams,,1st Drive Outcome,,Any other outcome,6.0

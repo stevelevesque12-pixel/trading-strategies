@@ -32,7 +32,8 @@ def to_wide(df: pd.DataFrame) -> pd.DataFrame:
     d = df[df["selection"].str.lower().isin(["over", "under"])].copy()
     d["side"] = d["selection"].str.lower() + "_odds"
     keys = ["sport", "date", "game", "start_time_ET", "team", "player", "market", "line"]
-    w = d.pivot_table(index=keys, columns="side", values="odds", aggfunc="first", dropna=False).reset_index()
+    d[keys] = d[keys].fillna("")
+    w = d.groupby(keys + ["side"])["odds"].first().unstack("side").reset_index()
     w = w.dropna(subset=["over_odds", "under_odds"])
     return w[keys + ["over_odds", "under_odds"]]
 

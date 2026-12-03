@@ -179,6 +179,8 @@ def nfl_first_drives(date: str) -> list[dict]:
 
 def drive_cat(text: str) -> str:
     t = str(text).lower()
+    if "other" in t:
+        return "other"
     if "miss" in t or "blocked fg" in t:
         return "missed fg"
     if "punt" in t:
@@ -279,8 +281,9 @@ def settle(r) -> tuple[str, str] | None:
         for first in nfl_first_drives(r["date"]):
             team = max(first, key=lambda n: sim(n, r["team"]), default=None)
             if team and sim(team, r["team"]) >= 0.8:
-                got = drive_cat(first[team])
-                return ("win" if drive_cat(sel) == got else "loss"), got
+                got, want = drive_cat(first[team]), drive_cat(sel)
+                hit = got not in ("punt", "touchdown", "field goal") if want == "other" else want == got
+                return ("win" if hit else "loss"), got
         return None
     return None
 

@@ -1,2 +1,4 @@
 date,sport,player_id,market,bet,decision,reason
 2026-12-01,NHL,8485395,shots,Under 2.5,skipped,"Red flag: 20-game history, just back from a long absence, recent shots avg ~2.5 vs model 1.8"
+2026-12-03,NHL,8484186,shots,Under 2.5,skipped,"Recent form: 3+ shots in 6 of last 10 (avg 3.0 vs model 2.1)"
+2026-12-03,NHL,8478445,shots,Under 2.5,skipped,"Recent form: 3+ shots in 6 of last 10 (avg 2.7 vs model 2.0)"
