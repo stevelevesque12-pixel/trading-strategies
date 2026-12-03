@@ -43,7 +43,10 @@ def price_nhl(odds_csv: str) -> pd.DataFrame:
     odds = match_players(parse_odds(odds_csv), eng)
     rows = []
     for r in odds.itertuples():
-        if r.player_id is None or pd.isna(r.player_id):
+        if r.player_id is None or pd.isna(r.player_id):   # no history: still log the line, unpriced
+            rows.append({"date": date, "game": f"{r.away}@{r.home}", "team": r.team, "player": r.player,
+                         "player_id": np.nan, "pos": "", "market": "shots", "type": r.type, "side": r.side,
+                         "line": float(r.line), "odds": float(r.odds), "proj": np.nan, "gp": 0, "model_p": np.nan})
             continue
         info = eng.player_info[r.player_id]
         is_home = r.team == r.home
@@ -74,7 +77,11 @@ def price_nba(odds_csv: str) -> pd.DataFrame:
             if (name_key(r.player), t) in by_key:
                 pid, team = by_key[(name_key(r.player), t)], t
                 break
-        if pid is None:
+        if pid is None:   # no history: still log the line, unpriced
+            for side, o in (("Over", r.over_odds), ("Under", r.under_odds)):
+                rows.append({"date": date, "game": f"{r.away}@{r.home}", "team": np.nan, "player": r.player,
+                             "player_id": np.nan, "pos": "", "market": r.stat, "type": "two_way", "side": side,
+                             "line": float(r.line), "odds": float(o), "proj": np.nan, "gp": 0, "model_p": np.nan})
             continue
         info = eng.info[pid]
         pr = Engine.project(eng, pid, info["pos"], r.away if team == r.home else r.home, season)
@@ -148,9 +155,19 @@ def grade() -> None:
         b = box.set_index(["d", "player_id"]).sort_index()
         for i in log.index[todo]:
             r = log.loc[i]
-            if (r["date"], r["team"]) not in played_teams:
+            teams = [r["team"]] if isinstance(r["team"], str) else r["game"].split("@")
+            if not any((r["date"], t) in played_teams for t in teams):
                 continue
-            key = (r["date"], r["player_id"])
+            pid = r["player_id"]
+            if pd.isna(pid):   # unpriced line: find the player by name in that game's box score
+                from .nba_props.paper import name_key
+                day = box[(box["d"] == r["date"]) & box["team"].isin(r["game"].split("@"))]
+                hit = day[day["name"].map(name_key) == name_key(r["player"])]
+                if hit.empty:
+                    log.loc[i, ["result", "flat_profit"]] = ["void", 0.0]
+                    continue
+                pid = hit["player_id"].iloc[0]
+            key = (r["date"], pid)
             if key not in b.index or b.loc[key, "played"].max() <= 0:
                 log.loc[i, ["result", "flat_profit"]] = ["void", 0.0]
                 continue
