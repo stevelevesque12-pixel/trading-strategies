@@ -4,7 +4,7 @@ Soccer,Premier League,2026-12-02,Leeds United @ Manchester City,14:30,,,Match Re
 Soccer,Premier League,2026-12-02,Leeds United @ Manchester City,14:30,,,Match Result,,Leeds United,4.4,0.2272727272727272,0.2135459477231629,3,loss,2-0,-10.0
 Soccer,Premier League,2026-12-02,Leeds United @ Manchester City,14:30,,,Total Goals,0.5,Over,1.025,0.9756097560975612,0.9317803660565724,2,win,2-0,0.2499999999999991
 Soccer,Premier League,2026-12-02,Leeds United @ Manchester City,14:30,,,Total Goals,0.5,Under,14.0,0.0714285714285714,0.0682196339434276,2,loss,2-0,-10.0
-Soccer,Premier League,2026-12-02,Leeds United @ Manchester City,14:30,,,Total Goals,1.5,Over,1.19,0.8403361344537815,0.7871198568872988,2,win,2-0,1.8999999999999997
+Soccer,Premier League,2026-12-02,Leeds United @ Manchester City,14:30,,,Total Goals,1.5,Over,1.19,0.8403361344537815,0.7871198568872988,2,win,2-0,1.9
 Soccer,Premier League,2026-12-02,Leeds United @ Manchester City,14:30,,,Total Goals,1.5,Under,4.4,0.2272727272727272,0.2128801431127012,2,loss,2-0,-10.0
 Soccer,Premier League,2026-12-02,Leeds United @ Manchester City,14:30,,,Total Goals,2.5,Over,1.62,0.6172839506172839,0.5702917771883289,2,loss,2-0,-10.0
 Soccer,Premier League,2026-12-02,Leeds United @ Manchester City,14:30,,,Total Goals,2.5,Under,2.15,0.4651162790697674,0.4297082228116711,2,win,2-0,11.5
@@ -219,7 +219,7 @@ Soccer,LaLiga,2026-12-02,Real Madrid @ Real Sociedad,13:00,,,Total Goals,3.5,Und
 Soccer,LaLiga,2026-12-02,Real Madrid @ Real Sociedad,13:00,,,Total Goals,4.5,Over,2.65,0.3773584905660377,0.3504901960784313,2,loss,0-4,-10.0
 Soccer,LaLiga,2026-12-02,Real Madrid @ Real Sociedad,13:00,,,Total Goals,4.5,Under,1.43,0.6993006993006994,0.6495098039215685,2,win,0-4,4.299999999999999
 Soccer,LaLiga,2026-12-02,Real Madrid @ Real Sociedad,13:00,,,Total Goals,5.5,Over,4.4,0.2272727272727272,0.2128801431127012,2,loss,0-4,-10.0
-Soccer,LaLiga,2026-12-02,Real Madrid @ Real Sociedad,13:00,,,Total Goals,5.5,Under,1.19,0.8403361344537815,0.7871198568872988,2,win,0-4,1.8999999999999997
+Soccer,LaLiga,2026-12-02,Real Madrid @ Real Sociedad,13:00,,,Total Goals,5.5,Under,1.19,0.8403361344537815,0.7871198568872988,2,win,0-4,1.9
 Soccer,LaLiga,2026-12-02,Real Madrid @ Real Sociedad,13:00,,,Total Goals,6.5,Over,7.75,0.1290322580645161,0.1213151927437641,2,loss,0-4,-10.0
 Soccer,LaLiga,2026-12-02,Real Madrid @ Real Sociedad,13:00,,,Total Goals,6.5,Under,1.07,0.9345794392523364,0.8786848072562359,2,win,0-4,0.7000000000000006
 Soccer,LaLiga,2026-12-02,Real Madrid @ Real Sociedad,13:00,,,Both Teams To Score,,Yes,1.46,0.684931506849315,0.6313131313131313,2,loss,0-4,-10.0
@@ -261,54 +261,54 @@ Tennis,WTA 125K Quito (ECU) - Clay,2026-12-02,Ipek Oz vs Polona Hercog,10:45,,,T
 Tennis,WTA 125K Quito (ECU) - Clay,2026-12-02,Ipek Oz vs Polona Hercog,10:45,,,Total Games,21.5,Under,1.83,0.5464480874316939,0.5027173913043478,2,loss,32,-10.0
 Tennis,WTA 125K Quito (ECU) - Clay,2026-12-02,Zhibek Kulambayeva vs Anastasia Zolotareva,10:45,,,Match Winner,,Z. Kulambayeva,1.62,0.6172839506172839,0.5759162303664922,2,loss,20 games,-10.0
 Tennis,WTA 125K Quito (ECU) - Clay,2026-12-02,Zhibek Kulambayeva vs Anastasia Zolotareva,10:45,,,Match Winner,,A. Zolotareva,2.2,0.4545454545454545,0.4240837696335078,2,win,20 games,12.000000000000002
-Tennis,WTA 125K Quito (ECU) - Clay,2026-12-02,Julia Riera vs Carolina Alves,12:45,,,Match Winner,,J. Riera,1.19,0.8403361344537815,0.7871198568872988,2,win,17 games,1.8999999999999997
+Tennis,WTA 125K Quito (ECU) - Clay,2026-12-02,Julia Riera vs Carolina Alves,12:45,,,Match Winner,,J. Riera,1.19,0.8403361344537815,0.7871198568872988,2,win,17 games,1.9
 Tennis,WTA 125K Quito (ECU) - Clay,2026-12-02,Julia Riera vs Carolina Alves,12:45,,,Match Winner,,C. Alves,4.4,0.2272727272727272,0.2128801431127012,2,loss,17 games,-10.0
 Tennis,WTA 125K Quito (ECU) - Clay,2026-12-02,Julia Riera vs Carolina Alves,12:45,,,Total Games,19.5,Over,1.87,0.53475935828877,0.4904632152588555,2,loss,17,-10.0
 Tennis,WTA 125K Quito (ECU) - Clay,2026-12-02,Julia Riera vs Carolina Alves,12:45,,,Total Games,19.5,Under,1.8,0.5555555555555556,0.5095367847411445,2,win,17,8.0
-Tennis,WTA 125K Quito (ECU) - Clay,2026-12-02,Tatjana Maria vs Laura Pigossi,12:45,,,Match Winner,,T. Maria,1.28,0.78125,0.7377049180327869,2,,,
-Tennis,WTA 125K Quito (ECU) - Clay,2026-12-02,Tatjana Maria vs Laura Pigossi,12:45,,,Match Winner,,L. Pigossi,3.6,0.2777777777777778,0.2622950819672131,2,,,
-Tennis,WTA 125K Quito (ECU) - Clay,2026-12-02,Tatjana Maria vs Laura Pigossi,12:45,,,Total Games,19.5,Over,1.75,0.5714285714285714,0.5218579234972677,2,,,
-Tennis,WTA 125K Quito (ECU) - Clay,2026-12-02,Tatjana Maria vs Laura Pigossi,12:45,,,Total Games,19.5,Under,1.91,0.5235602094240838,0.4781420765027322,2,,,
-Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Match Result,,Tottenham Hotspur,1.77,0.5649717514124294,0.5353140808093744,3,,,
-Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Match Result,,Draw,3.8,0.2631578947368421,0.2493436639559454,3,,,
-Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Match Result,,Fulham FC,4.4,0.22727272727272727,0.21534225523468015,3,,,
-Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Total Goals,0.5,Over,1.045,0.9569377990430623,0.9053870529651425,2,,,
-Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Total Goals,0.5,Under,10.0,0.1,0.09461294703485738,2,,,
-Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Total Goals,1.5,Over,1.27,0.7874015748031495,0.7337526205450734,2,,,
-Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Total Goals,1.5,Under,3.5,0.2857142857142857,0.26624737945492666,2,,,
-Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Total Goals,2.5,Over,1.87,0.53475935828877,0.4945945945945946,2,,,
-Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Total Goals,2.5,Under,1.83,0.5464480874316939,0.5054054054054055,2,,,
-Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Total Goals,3.5,Over,3.2,0.3125,0.29046563192904656,2,,,
-Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Total Goals,3.5,Under,1.31,0.7633587786259541,0.7095343680709534,2,,,
-Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Total Goals,4.5,Over,6.25,0.16,0.15081521739130438,2,,,
-Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Total Goals,4.5,Under,1.11,0.9009009009009008,0.8491847826086957,2,,,
-Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Total Goals,5.5,Over,12.5,0.08,0.07612712490761271,2,,,
-Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Total Goals,5.5,Under,1.03,0.970873786407767,0.9238728750923872,2,,,
-Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Total Goals,6.5,Over,26.0,0.038461538461538464,0.037072701011073655,2,,,
-Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Total Goals,6.5,Under,1.001,0.9990009990009991,0.9629272989889263,2,,,
-Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Both Teams To Score,,Yes,1.8,0.5555555555555556,0.5095367847411445,2,,,
-Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Both Teams To Score,,No,1.87,0.53475935828877,0.49046321525885556,2,,,
-Tennis,WTA 125K Angers (FRA) - Hard,2026-12-03,Katarina Zavatska vs Clara Burel,13:15,,,Match Winner,,K. Zavatska,4.0,0.25,0.23371647509578544,2,,,
-Tennis,WTA 125K Angers (FRA) - Hard,2026-12-03,Katarina Zavatska vs Clara Burel,13:15,,,Match Winner,,C. Burel,1.22,0.819672131147541,0.7662835249042146,2,,,
-Tennis,WTA 125K Angers (FRA) - Hard,2026-12-03,Katarina Zavatska vs Clara Burel,13:15,,,Total Games,20.5,Over,1.91,0.5235602094240838,0.4781420765027322,2,,,
-Tennis,WTA 125K Angers (FRA) - Hard,2026-12-03,Katarina Zavatska vs Clara Burel,13:15,,,Total Games,20.5,Under,1.75,0.5714285714285714,0.5218579234972677,2,,,
-Tennis,WTA 125K Angers (FRA) - Hard,2026-12-03,Elsa Jacquemot vs Aliona Falei,15:15,,,Match Winner,,E. Jacquemot,1.62,0.6172839506172839,0.5759162303664922,2,,,
-Tennis,WTA 125K Angers (FRA) - Hard,2026-12-03,Elsa Jacquemot vs Aliona Falei,15:15,,,Match Winner,,A. Falei,2.2,0.45454545454545453,0.42408376963350786,2,,,
-Tennis,WTA 125K Angers (FRA) - Hard,2026-12-03,Elsa Jacquemot vs Aliona Falei,15:15,,,Total Games,21.5,Over,1.8,0.5555555555555556,0.5095367847411445,2,,,
-Tennis,WTA 125K Angers (FRA) - Hard,2026-12-03,Elsa Jacquemot vs Aliona Falei,15:15,,,Total Games,21.5,Under,1.87,0.53475935828877,0.49046321525885556,2,,,
-Tennis,WTA 125K Quito (ECU) - Clay,2026-12-03,Marie Vogt vs Miriana Tona,10:00,,,Match Winner,,M. Vogt,1.67,0.5988023952095809,0.557029177718833,2,,,
-Tennis,WTA 125K Quito (ECU) - Clay,2026-12-03,Marie Vogt vs Miriana Tona,10:00,,,Match Winner,,M. Tona,2.1,0.47619047619047616,0.44297082228116713,2,,,
-Tennis,WTA 125K Quito (ECU) - Clay,2026-12-03,Marie Vogt vs Miriana Tona,10:00,,,Total Games,20.5,Over,1.7,0.5882352941176471,0.5405405405405405,2,,,
-Tennis,WTA 125K Quito (ECU) - Clay,2026-12-03,Marie Vogt vs Miriana Tona,10:00,,,Total Games,20.5,Under,2.0,0.5,0.45945945945945943,2,,,
-Tennis,WTA 125K Quito (ECU) - Clay,2026-12-03,Marie Vogt vs Miriana Tona,10:00,,,Total Games,21.5,Over,1.85,0.5405405405405405,0.4972826086956521,2,,,
-Tennis,WTA 125K Quito (ECU) - Clay,2026-12-03,Marie Vogt vs Miriana Tona,10:00,,,Total Games,21.5,Under,1.83,0.5464480874316939,0.5027173913043478,2,,,
-Tennis,WTA 125K Quito (ECU) - Clay,2026-12-03,Marie Vogt vs Miriana Tona,10:00,,,Total Games,22.5,Over,2.1,0.47619047619047616,0.43548387096774194,2,,,
-Tennis,WTA 125K Quito (ECU) - Clay,2026-12-03,Marie Vogt vs Miriana Tona,10:00,,,Total Games,22.5,Under,1.62,0.6172839506172839,0.5645161290322581,2,,,
-NFL,NFL,2026-12-03,Kansas City Chiefs @ Los Angeles Rams,20:15,Kansas City Chiefs,,1st Drive Outcome,,Offensive TD,3.5,0.2857142857142857,0.25053340751111136,4,,,
-NFL,NFL,2026-12-03,Kansas City Chiefs @ Los Angeles Rams,20:15,Kansas City Chiefs,,1st Drive Outcome,,Field goal made,5.0,0.2,0.175373385257778,4,,,
-NFL,NFL,2026-12-03,Kansas City Chiefs @ Los Angeles Rams,20:15,Kansas City Chiefs,,1st Drive Outcome,,Punt,2.049,0.4880429477794046,0.4279487195162957,4,,,
-NFL,NFL,2026-12-03,Kansas City Chiefs @ Los Angeles Rams,20:15,Kansas City Chiefs,,1st Drive Outcome,,Any other outcome,6.0,0.16666666666666666,0.14614448771481497,4,,,
-NFL,NFL,2026-12-03,Kansas City Chiefs @ Los Angeles Rams,20:15,Los Angeles Rams,,1st Drive Outcome,,Offensive TD,3.799,0.26322716504343247,0.23035255162702728,4,,,
-NFL,NFL,2026-12-03,Kansas City Chiefs @ Los Angeles Rams,20:15,Los Angeles Rams,,1st Drive Outcome,,Field goal made,5.0,0.2,0.17502186872621536,4,,,
-NFL,NFL,2026-12-03,Kansas City Chiefs @ Los Angeles Rams,20:15,Los Angeles Rams,,1st Drive Outcome,,Punt,1.95,0.5128205128205129,0.4487740223749112,4,,,
-NFL,NFL,2026-12-03,Kansas City Chiefs @ Los Angeles Rams,20:15,Los Angeles Rams,,1st Drive Outcome,,Any other outcome,6.0,0.16666666666666666,0.14585155727184612,4,,,
+Tennis,WTA 125K Quito (ECU) - Clay,2026-12-02,Tatjana Maria vs Laura Pigossi,12:45,,,Match Winner,,T. Maria,1.28,0.78125,0.7377049180327869,2,loss,18 games,-10.0
+Tennis,WTA 125K Quito (ECU) - Clay,2026-12-02,Tatjana Maria vs Laura Pigossi,12:45,,,Match Winner,,L. Pigossi,3.6,0.2777777777777778,0.2622950819672131,2,win,18 games,26.0
+Tennis,WTA 125K Quito (ECU) - Clay,2026-12-02,Tatjana Maria vs Laura Pigossi,12:45,,,Total Games,19.5,Over,1.75,0.5714285714285714,0.5218579234972677,2,loss,18,-10.0
+Tennis,WTA 125K Quito (ECU) - Clay,2026-12-02,Tatjana Maria vs Laura Pigossi,12:45,,,Total Games,19.5,Under,1.91,0.5235602094240838,0.4781420765027322,2,win,18,9.1
+Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Match Result,,Tottenham Hotspur,1.77,0.5649717514124294,0.5353140808093744,3,loss,1-1,-10.0
+Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Match Result,,Draw,3.8,0.2631578947368421,0.2493436639559454,3,win,1-1,28.0
+Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Match Result,,Fulham FC,4.4,0.2272727272727272,0.2153422552346801,3,loss,1-1,-10.0
+Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Total Goals,0.5,Over,1.045,0.9569377990430624,0.9053870529651424,2,win,1-1,0.4499999999999993
+Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Total Goals,0.5,Under,10.0,0.1,0.0946129470348573,2,loss,1-1,-10.0
+Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Total Goals,1.5,Over,1.27,0.7874015748031495,0.7337526205450734,2,win,1-1,2.7
+Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Total Goals,1.5,Under,3.5,0.2857142857142857,0.2662473794549266,2,loss,1-1,-10.0
+Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Total Goals,2.5,Over,1.87,0.53475935828877,0.4945945945945946,2,loss,1-1,-10.0
+Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Total Goals,2.5,Under,1.83,0.5464480874316939,0.5054054054054055,2,win,1-1,8.3
+Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Total Goals,3.5,Over,3.2,0.3125,0.2904656319290465,2,loss,1-1,-10.0
+Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Total Goals,3.5,Under,1.31,0.7633587786259541,0.7095343680709534,2,win,1-1,3.1000000000000005
+Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Total Goals,4.5,Over,6.25,0.16,0.1508152173913043,2,loss,1-1,-10.0
+Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Total Goals,4.5,Under,1.11,0.9009009009009008,0.8491847826086957,2,win,1-1,1.100000000000001
+Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Total Goals,5.5,Over,12.5,0.08,0.0761271249076127,2,loss,1-1,-10.0
+Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Total Goals,5.5,Under,1.03,0.970873786407767,0.9238728750923872,2,win,1-1,0.30000000000000027
+Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Total Goals,6.5,Over,26.0,0.0384615384615384,0.0370727010110736,2,loss,1-1,-10.0
+Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Total Goals,6.5,Under,1.001,0.9990009990009991,0.9629272989889264,2,win,1-1,0.009999999999998899
+Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Both Teams To Score,,Yes,1.8,0.5555555555555556,0.5095367847411445,2,win,1-1,8.0
+Soccer,Premier League,2026-12-03,Fulham FC @ Tottenham Hotspur,15:00,,,Both Teams To Score,,No,1.87,0.53475935828877,0.4904632152588555,2,loss,1-1,-10.0
+Tennis,WTA 125K Angers (FRA) - Hard,2026-12-03,Katarina Zavatska vs Clara Burel,13:15,,,Match Winner,,K. Zavatska,4.0,0.25,0.2337164750957854,2,loss,19 games,-10.0
+Tennis,WTA 125K Angers (FRA) - Hard,2026-12-03,Katarina Zavatska vs Clara Burel,13:15,,,Match Winner,,C. Burel,1.22,0.819672131147541,0.7662835249042146,2,win,19 games,2.1999999999999997
+Tennis,WTA 125K Angers (FRA) - Hard,2026-12-03,Katarina Zavatska vs Clara Burel,13:15,,,Total Games,20.5,Over,1.91,0.5235602094240838,0.4781420765027322,2,loss,19,-10.0
+Tennis,WTA 125K Angers (FRA) - Hard,2026-12-03,Katarina Zavatska vs Clara Burel,13:15,,,Total Games,20.5,Under,1.75,0.5714285714285714,0.5218579234972677,2,win,19,7.5
+Tennis,WTA 125K Angers (FRA) - Hard,2026-12-03,Elsa Jacquemot vs Aliona Falei,15:15,,,Match Winner,,E. Jacquemot,1.62,0.6172839506172839,0.5759162303664922,2,loss,15 games,-10.0
+Tennis,WTA 125K Angers (FRA) - Hard,2026-12-03,Elsa Jacquemot vs Aliona Falei,15:15,,,Match Winner,,A. Falei,2.2,0.4545454545454545,0.4240837696335078,2,win,15 games,12.000000000000002
+Tennis,WTA 125K Angers (FRA) - Hard,2026-12-03,Elsa Jacquemot vs Aliona Falei,15:15,,,Total Games,21.5,Over,1.8,0.5555555555555556,0.5095367847411445,2,loss,15,-10.0
+Tennis,WTA 125K Angers (FRA) - Hard,2026-12-03,Elsa Jacquemot vs Aliona Falei,15:15,,,Total Games,21.5,Under,1.87,0.53475935828877,0.4904632152588555,2,win,15,8.700000000000001
+Tennis,WTA 125K Quito (ECU) - Clay,2026-12-03,Marie Vogt vs Miriana Tona,10:00,,,Match Winner,,M. Vogt,1.67,0.5988023952095809,0.557029177718833,2,win,26 games,6.699999999999999
+Tennis,WTA 125K Quito (ECU) - Clay,2026-12-03,Marie Vogt vs Miriana Tona,10:00,,,Match Winner,,M. Tona,2.1,0.4761904761904761,0.4429708222811671,2,loss,26 games,-10.0
+Tennis,WTA 125K Quito (ECU) - Clay,2026-12-03,Marie Vogt vs Miriana Tona,10:00,,,Total Games,20.5,Over,1.7,0.5882352941176471,0.5405405405405405,2,win,26,7.0
+Tennis,WTA 125K Quito (ECU) - Clay,2026-12-03,Marie Vogt vs Miriana Tona,10:00,,,Total Games,20.5,Under,2.0,0.5,0.4594594594594594,2,loss,26,-10.0
+Tennis,WTA 125K Quito (ECU) - Clay,2026-12-03,Marie Vogt vs Miriana Tona,10:00,,,Total Games,21.5,Over,1.85,0.5405405405405405,0.4972826086956521,2,win,26,8.5
+Tennis,WTA 125K Quito (ECU) - Clay,2026-12-03,Marie Vogt vs Miriana Tona,10:00,,,Total Games,21.5,Under,1.83,0.5464480874316939,0.5027173913043478,2,loss,26,-10.0
+Tennis,WTA 125K Quito (ECU) - Clay,2026-12-03,Marie Vogt vs Miriana Tona,10:00,,,Total Games,22.5,Over,2.1,0.4761904761904761,0.4354838709677419,2,win,26,11.0
+Tennis,WTA 125K Quito (ECU) - Clay,2026-12-03,Marie Vogt vs Miriana Tona,10:00,,,Total Games,22.5,Under,1.62,0.6172839506172839,0.5645161290322581,2,loss,26,-10.0
+NFL,NFL,2026-12-03,Kansas City Chiefs @ Los Angeles Rams,20:15,Kansas City Chiefs,,1st Drive Outcome,,Offensive TD,3.5,0.2857142857142857,0.2505334075111113,4,loss,punt,-10.0
+NFL,NFL,2026-12-03,Kansas City Chiefs @ Los Angeles Rams,20:15,Kansas City Chiefs,,1st Drive Outcome,,Field goal made,5.0,0.2,0.175373385257778,4,loss,punt,-10.0
+NFL,NFL,2026-12-03,Kansas City Chiefs @ Los Angeles Rams,20:15,Kansas City Chiefs,,1st Drive Outcome,,Punt,2.049,0.4880429477794046,0.4279487195162957,4,win,punt,10.489999999999998
+NFL,NFL,2026-12-03,Kansas City Chiefs @ Los Angeles Rams,20:15,Kansas City Chiefs,,1st Drive Outcome,,Any other outcome,6.0,0.1666666666666666,0.1461444877148149,4,loss,punt,-10.0
+NFL,NFL,2026-12-03,Kansas City Chiefs @ Los Angeles Rams,20:15,Los Angeles Rams,,1st Drive Outcome,,Offensive TD,3.799,0.2632271650434324,0.2303525516270272,4,loss,punt,-10.0
+NFL,NFL,2026-12-03,Kansas City Chiefs @ Los Angeles Rams,20:15,Los Angeles Rams,,1st Drive Outcome,,Field goal made,5.0,0.2,0.1750218687262153,4,loss,punt,-10.0
+NFL,NFL,2026-12-03,Kansas City Chiefs @ Los Angeles Rams,20:15,Los Angeles Rams,,1st Drive Outcome,,Punt,1.95,0.5128205128205129,0.4487740223749112,4,win,punt,9.5
+NFL,NFL,2026-12-03,Kansas City Chiefs @ Los Angeles Rams,20:15,Los Angeles Rams,,1st Drive Outcome,,Any other outcome,6.0,0.1666666666666666,0.1458515572718461,4,loss,punt,-10.0
