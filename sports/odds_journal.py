@@ -41,10 +41,15 @@ def norm(s) -> str:
 
 
 def sim(a, b) -> float:
+    if " | " in str(b):   # several names for one team: best match wins
+        return max(sim(a, x) for x in str(b).split(" | "))
+    ini = lambda x: "".join(w[0] for w in re.sub(r"[^a-z ]", " ", str(x).lower()).split())
+    if str(b).replace(" ", "").lower() == ini(a) or str(a).replace(" ", "").lower() == ini(b):
+        return 0.95   # LAFC <-> Los Angeles FC
     a, b = norm(a), norm(b)
     if not a or not b:
         return 0.0
-    if a in b or b in a:
+    if a in b or b in a or set(a.split()) == set(b.split()):
         return 0.95
     last_a, last_b = a.split()[-1], b.split()[-1]
     s = difflib.SequenceMatcher(None, a, b).ratio()
@@ -107,7 +112,9 @@ def soccer_events(date: str) -> list[dict]:
                 if not c["status"]["type"].get("completed"):
                     continue
                 t = {x["homeAway"]: x for x in c["competitors"]}
-                out.append({"home": t["home"]["team"]["displayName"], "away": t["away"]["team"]["displayName"],
+                names = lambda x: " | ".join(filter(None, {x["team"].get(k) for k in
+                                                          ("displayName", "shortDisplayName", "name", "location", "abbreviation")}))
+                out.append({"home": names(t["home"]), "away": names(t["away"]),
                             "hs": int(t["home"]["score"]), "as": int(t["away"]["score"]), "league": lg})
     return out
 
