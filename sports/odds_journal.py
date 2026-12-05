@@ -43,7 +43,7 @@ def norm(s) -> str:
 def sim(a, b) -> float:
     if " | " in str(b):   # several names for one team: best match wins
         return max(sim(a, x) for x in str(b).split(" | "))
-    ini = lambda x: "".join(w[0] for w in re.sub(r"[^a-z ]", " ", str(x).lower()).split())
+    ini = lambda x: "".join(w if len(w) <= 2 else w[0] for w in re.sub(r"[^a-z ]", " ", str(x).lower()).split())
     if str(b).replace(" ", "").lower() == ini(a) or str(a).replace(" ", "").lower() == ini(b):
         return 0.95   # LAFC <-> Los Angeles FC
     a, b = norm(a), norm(b)

@@ -169,25 +169,25 @@ Soccer,Major League Soccer,2026-12-02,Philadelphia Union @ New England Revolutio
 Soccer,Major League Soccer,2026-12-02,Philadelphia Union @ New England Revolution,19:00,,,Total Goals,6.5,Under,1.004,0.99601593625498,0.9543719323759317,2,win,2-1,0.04
 Soccer,Major League Soccer,2026-12-02,Philadelphia Union @ New England Revolution,19:00,,,Both Teams To Score,,Yes,1.55,0.6451612903225806,0.5921052631578947,2,win,2-1,5.5
 Soccer,Major League Soccer,2026-12-02,Philadelphia Union @ New England Revolution,19:00,,,Both Teams To Score,,No,2.25,0.4444444444444444,0.4078947368421052,2,loss,2-1,-10.0
-Soccer,Major League Soccer,2026-12-02,Los Angeles FC @ St. Louis City SC,20:30,,,Match Result,,St. Louis City SC,2.75,0.3636363636363636,0.3383199079401611,3,,,
-Soccer,Major League Soccer,2026-12-02,Los Angeles FC @ St. Louis City SC,20:30,,,Match Result,,Draw,3.3,0.303030303030303,0.2819332566168009,3,,,
-Soccer,Major League Soccer,2026-12-02,Los Angeles FC @ St. Louis City SC,20:30,,,Match Result,,Los Angeles FC,2.45,0.4081632653061224,0.379746835443038,3,,,
-Soccer,Major League Soccer,2026-12-02,Los Angeles FC @ St. Louis City SC,20:30,,,Total Goals,0.5,Over,1.03,0.970873786407767,0.9177972865123704,2,,,
-Soccer,Major League Soccer,2026-12-02,Los Angeles FC @ St. Louis City SC,20:30,,,Total Goals,0.5,Under,11.5,0.0869565217391304,0.0822027134876296,2,,,
-Soccer,Major League Soccer,2026-12-02,Los Angeles FC @ St. Louis City SC,20:30,,,Total Goals,1.5,Over,1.23,0.8130081300813008,0.7554671968190856,2,,,
-Soccer,Major League Soccer,2026-12-02,Los Angeles FC @ St. Louis City SC,20:30,,,Total Goals,1.5,Under,3.8,0.2631578947368421,0.2445328031809145,2,,,
-Soccer,Major League Soccer,2026-12-02,Los Angeles FC @ St. Louis City SC,20:30,,,Total Goals,2.5,Over,1.75,0.5714285714285714,0.5244565217391304,2,,,
-Soccer,Major League Soccer,2026-12-02,Los Angeles FC @ St. Louis City SC,20:30,,,Total Goals,2.5,Under,1.93,0.5181347150259068,0.4755434782608696,2,,,
-Soccer,Major League Soccer,2026-12-02,Los Angeles FC @ St. Louis City SC,20:30,,,Total Goals,3.5,Over,2.87,0.3484320557491289,0.3215130023640662,2,,,
-Soccer,Major League Soccer,2026-12-02,Los Angeles FC @ St. Louis City SC,20:30,,,Total Goals,3.5,Under,1.36,0.7352941176470588,0.6784869976359339,2,,,
-Soccer,Major League Soccer,2026-12-02,Los Angeles FC @ St. Louis City SC,20:30,,,Total Goals,4.5,Over,5.5,0.1818181818181818,0.1704374057315233,2,,,
-Soccer,Major League Soccer,2026-12-02,Los Angeles FC @ St. Louis City SC,20:30,,,Total Goals,4.5,Under,1.13,0.8849557522123894,0.8295625942684766,2,,,
-Soccer,Major League Soccer,2026-12-02,Los Angeles FC @ St. Louis City SC,20:30,,,Total Goals,5.5,Over,11.0,0.0909090909090909,0.0859991690901537,2,,,
-Soccer,Major League Soccer,2026-12-02,Los Angeles FC @ St. Louis City SC,20:30,,,Total Goals,5.5,Under,1.035,0.9661835748792272,0.9140008309098464,2,,,
-Soccer,Major League Soccer,2026-12-02,Los Angeles FC @ St. Louis City SC,20:30,,,Total Goals,6.5,Over,23.0,0.0434782608695652,0.0417465211232397,2,,,
-Soccer,Major League Soccer,2026-12-02,Los Angeles FC @ St. Louis City SC,20:30,,,Total Goals,6.5,Under,1.002,0.998003992015968,0.9582534788767604,2,,,
-Soccer,Major League Soccer,2026-12-02,Los Angeles FC @ St. Louis City SC,20:30,,,Both Teams To Score,,Yes,1.6,0.625,0.5789473684210527,2,,,
-Soccer,Major League Soccer,2026-12-02,Los Angeles FC @ St. Louis City SC,20:30,,,Both Teams To Score,,No,2.2,0.4545454545454545,0.4210526315789473,2,,,
+Soccer,Major League Soccer,2026-12-02,Los Angeles FC @ St. Louis City SC,20:30,,,Match Result,,St. Louis City SC,2.75,0.3636363636363636,0.3383199079401611,3,win,1-0,17.5
+Soccer,Major League Soccer,2026-12-02,Los Angeles FC @ St. Louis City SC,20:30,,,Match Result,,Draw,3.3,0.303030303030303,0.2819332566168009,3,loss,1-0,-10.0
+Soccer,Major League Soccer,2026-12-02,Los Angeles FC @ St. Louis City SC,20:30,,,Match Result,,Los Angeles FC,2.45,0.4081632653061224,0.379746835443038,3,loss,1-0,-10.0
+Soccer,Major League Soccer,2026-12-02,Los Angeles FC @ St. Louis City SC,20:30,,,Total Goals,0.5,Over,1.03,0.970873786407767,0.9177972865123704,2,win,1-0,0.30000000000000027
+Soccer,Major League Soccer,2026-12-02,Los Angeles FC @ St. Louis City SC,20:30,,,Total Goals,0.5,Under,11.5,0.0869565217391304,0.0822027134876296,2,loss,1-0,-10.0
+Soccer,Major League Soccer,2026-12-02,Los Angeles FC @ St. Louis City SC,20:30,,,Total Goals,1.5,Over,1.23,0.8130081300813008,0.7554671968190856,2,loss,1-0,-10.0
+Soccer,Major League Soccer,2026-12-02,Los Angeles FC @ St. Louis City SC,20:30,,,Total Goals,1.5,Under,3.8,0.2631578947368421,0.2445328031809145,2,win,1-0,28.0
+Soccer,Major League Soccer,2026-12-02,Los Angeles FC @ St. Louis City SC,20:30,,,Total Goals,2.5,Over,1.75,0.5714285714285714,0.5244565217391304,2,loss,1-0,-10.0
+Soccer,Major League Soccer,2026-12-02,Los Angeles FC @ St. Louis City SC,20:30,,,Total Goals,2.5,Under,1.93,0.5181347150259068,0.4755434782608696,2,win,1-0,9.299999999999999
+Soccer,Major League Soccer,2026-12-02,Los Angeles FC @ St. Louis City SC,20:30,,,Total Goals,3.5,Over,2.87,0.3484320557491289,0.3215130023640662,2,loss,1-0,-10.0
+Soccer,Major League Soccer,2026-12-02,Los Angeles FC @ St. Louis City SC,20:30,,,Total Goals,3.5,Under,1.36,0.7352941176470588,0.6784869976359339,2,win,1-0,3.600000000000001
+Soccer,Major League Soccer,2026-12-02,Los Angeles FC @ St. Louis City SC,20:30,,,Total Goals,4.5,Over,5.5,0.1818181818181818,0.1704374057315233,2,loss,1-0,-10.0
+Soccer,Major League Soccer,2026-12-02,Los Angeles FC @ St. Louis City SC,20:30,,,Total Goals,4.5,Under,1.13,0.8849557522123894,0.8295625942684766,2,win,1-0,1.299999999999999
+Soccer,Major League Soccer,2026-12-02,Los Angeles FC @ St. Louis City SC,20:30,,,Total Goals,5.5,Over,11.0,0.0909090909090909,0.0859991690901537,2,loss,1-0,-10.0
+Soccer,Major League Soccer,2026-12-02,Los Angeles FC @ St. Louis City SC,20:30,,,Total Goals,5.5,Under,1.035,0.9661835748792272,0.9140008309098464,2,win,1-0,0.3499999999999992
+Soccer,Major League Soccer,2026-12-02,Los Angeles FC @ St. Louis City SC,20:30,,,Total Goals,6.5,Over,23.0,0.0434782608695652,0.0417465211232397,2,loss,1-0,-10.0
+Soccer,Major League Soccer,2026-12-02,Los Angeles FC @ St. Louis City SC,20:30,,,Total Goals,6.5,Under,1.002,0.998003992015968,0.9582534788767604,2,win,1-0,0.020000000000000018
+Soccer,Major League Soccer,2026-12-02,Los Angeles FC @ St. Louis City SC,20:30,,,Both Teams To Score,,Yes,1.6,0.625,0.5789473684210527,2,loss,1-0,-10.0
+Soccer,Major League Soccer,2026-12-02,Los Angeles FC @ St. Louis City SC,20:30,,,Both Teams To Score,,No,2.2,0.4545454545454545,0.4210526315789473,2,win,1-0,12.000000000000002
 Soccer,Major League Soccer,2026-12-02,Houston Dynamo @ San Jose Earthquakes,22:00,,,Match Result,,San Jose Earthquakes,2.05,0.4878048780487805,0.453118870145155,3,win,3-1,10.499999999999998
 Soccer,Major League Soccer,2026-12-02,Houston Dynamo @ San Jose Earthquakes,22:00,,,Match Result,,Draw,3.3,0.303030303030303,0.2814829344841114,3,loss,3-1,-10.0
 Soccer,Major League Soccer,2026-12-02,Houston Dynamo @ San Jose Earthquakes,22:00,,,Match Result,,Houston Dynamo,3.5,0.2857142857142857,0.2653981953707336,3,loss,3-1,-10.0
